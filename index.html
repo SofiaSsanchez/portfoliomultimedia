@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sofia — Diseño multimedial</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body><button id="fab" type="button">↑ Arriba</button><main id="app">
+<div class="view on" id="v-home"><header class="cover">
+  <div class="top"><span>Sofia — diseño multimedial</span><span>La Plata · <time id="clk"></time></span></div>
+  <div class="staff" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><span class="dot" id="dot"></span></div>
+  <p class="hint">♪ tocá el pentagrama</p>
+  <h1 class="nm" aria-label="Sofia"><span style="--i:0" aria-hidden="true">S</span><span style="--i:1" aria-hidden="true">o</span><span style="--i:2" aria-hidden="true">f</span><span style="--i:3" aria-hidden="true">i</span><span style="--i:4" aria-hidden="true">a</span></h1>
+  <div class="bottom">
+    <p class="sub">Diseño y programo webs e interfaces que responden a quien las usa.</p>
+    <span><a href="#trabajo">Ver proyectos</a> · <a href="#sobre-mi">Sobre mí</a> · <a href="mailto:sofisphoto26@gmail.com">Contacto</a></span>
+  </div>
+</header>
+<div class="ticker" aria-hidden="true"><div class="track"><span>diseño web</span><b>◦</b><span>código</span><b>◦</b><span>interacción</span><b>◦</b><span>sonido</span><b>◦</b><span>machine learning</span><b>◦</b><span>fotografía</span><b>◦</b><span>diseño web</span><b>◦</b><span>código</span><b>◦</b><span>interacción</span><b>◦</b><span>sonido</span><b>◦</b><span>machine learning</span><b>◦</b><span>fotografía</span><b>◦</b></div></div><div class="work" id="trabajo">
+  <h2>Proyectos</h2>
+  <a class="row" href="#solari"><span class="n">01</span><h3>Tienda de accesorios</h3><p>Identidad y tienda online para una marca de joyería gótica. Concepto, diseño y flujo de compra por WhatsApp.</p></a>
+  <a class="row" href="#voz"><span class="n">02</span><h3>Voz y aplausos</h3><p>Imagen generativa que cambia según el rango de tu voz y cada aplauso. Programación: Sofia.</p></a>
+  <a class="row" href="#vhs"><span class="n">03</span><h3>Recomendaster Video</h3><p>Puesto interactivo con VHS, control remoto y lectora. Estética e interacción: Sofia.</p></a>
+  <a class="row" href="#radio"><span class="n">04</span><h3>Comunidad RED 92</h3><p>Landing responsive para la comunidad de WhatsApp de una radio. Diseño y programación: Sofia.</p></a>
+</div><section class="about" id="sobre-mi">
+  <h2>Sobre mí</h2>
+  <div class="ab">
+    <img src="images/retrato-de-sofia.jpg" alt="Retrato de Sofia">
+    <div>
+      <p>Soy Sofia, diseñadora multimedial de La Plata. Diseño y programo webs, landings y piezas interactivas donde lo visual y el código van juntos.</p>
+      <p>Estudio diseño multimedial en la Facultad de Artes de la UNLP y estoy cursando cuarto año. Ahí hice desde obras con sonido y machine learning hasta puestos interactivos físicos y una landing para una radio. Por fuera, diseñé la identidad y la experiencia de compra de Solari, mi marca de joyería.</p>
+      <p>Fuera de las pantallas, la fotografía es mi otra mitad, y me mueven la música, el dibujo de línea y los perros. Lo gótico y lo técnico se cuelan en todo lo que hago.</p>
+      <dl>
+        <dt>Hago</dt><dd>Diseño web y landings, interfaces e interacción, programación front-end básica y fotografía.</dd>
+        <dt>Herramientas</dt><dd>Figma, HTML, CSS, JavaScript con p5.js y Arduino.</dd>
+        <dt>Busco</dt><dd>Proyectos de diseño y desarrollo web, landings y cosas visuales e interactivas.</dd>
+      </dl>
+      <small><a href="https://sofiassanchez.github.io/portfolioSofiaSanchez/index.html#inicio" target="_blank" rel="noopener">Fotografía</a> · <a href="mailto:sofisphoto26@gmail.com">sofisphoto26@gmail.com</a></small>
+    </div>
+  </div>
+</section></div>
+<div class="view" id="v-solari"><header class="head">
+  <a class="back" href="#">Sofia — volver a proyectos</a>
+  <h1>Solari</h1>
+  <p class="lead">Identidad y tienda online para una marca de joyería gótica de La Plata.</p>
+</header><img class="hero" alt="Tablero de diseño de Solari: logo dorado de sol y luna, ornamentos góticos en línea fina y fondo negro" src="images/tablero-de-diseno-de-solari.png"><div class="paper">
+  <div class="cols">
+    <dl class="meta">
+      <dt>Cliente</dt><dd>Solari, emprendimiento propio</dd>
+      <dt>Mi parte</dt><dd>Concepto, identidad visual, diseño de interfaz y del flujo de compra</dd>
+      <dt>Desarrollo</dt><dd>Dirigí la programación con herramientas de IA</dd>
+      <dt>Estado</dt><dd>Publicada y en uso</dd>
+    </dl>
+    <div>
+      <h2>Una marca con identidad propia</h2>
+      <p>Partí de un sistema visual: logo de sol y luna, filigranas góticas en línea fina, negro profundo, dorado y una serif con carácter. El tablero de la izquierda fue la base de todo el sitio, y cada pantalla reutiliza esos elementos.</p>
+      <h2>Vender sin pasarela de pago</h2>
+      <p>Solari es una marca chica y vende por WhatsApp. En lugar de un sistema de pagos, diseñé un flujo que deja el pedido listo para cerrar la venta en una conversación:</p>
+      <ol class="flow">
+        <li>La persona arma su carrito con los productos que quiere.</li>
+        <li>Elige el método de pago.</li>
+        <li>Elige envío o retiro en un punto de entrega.</li>
+        <li>Se genera un mensaje automático de WhatsApp con todo el pedido ordenado.</li>
+      </ol>
+      <div class="btns">
+        <a class="btn main" href="https://sofiassanchez.github.io/solari/" target="_blank" rel="noopener">Visitar la tienda</a>
+        <a class="btn" href="https://www.instagram.com/solari.sl/" target="_blank" rel="noopener">Instagram @solari.sl</a>
+      </div>
+    </div>
+  </div>
+</div></div>
+<div class="view" id="v-voz"><header class="head">
+  <a class="back" href="#">Sofia — volver a proyectos</a>
+  <h1>Voz y aplausos</h1>
+  <p class="lead">Una imagen generativa que traduce tu voz en color y forma, y se transforma con cada aplauso.</p>
+</header><img class="hero" alt="Obra generativa: líneas horizontales en degradé de verde a celeste que convergen en una onda central sobre fondo negro" src="images/obra-generativa-lineas-horizontales-en.png"><div class="paper">
+  <div class="cols">
+    <dl class="meta">
+      <dt>Contexto</dt><dd>Tecnología Multimedial 2, Cátedra Causa, Facultad de Artes UNLP</dd>
+      <dt>Equipo</dt><dd>Lautaro Moscardi, Sofia Sanchez Ponce y Juan Francisco Ferrigno</dd>
+      <dt>Mi parte</dt><dd>Programación completa de la obra</dd>
+      <dt>Herramientas</dt><dd>p5.js, p5.sound, machine learning para reconocer aplausos</dd>
+    </dl>
+    <div>
+      <h2>De un cuadro a una obra que escucha</h2>
+      <p>Partimos de la serie “Las cuatro estaciones” de Eusebio Sempere: líneas horizontales que nacen en los bordes y chocan en una línea ondulada central, con una paleta distinta para cada estación. Nuestra propuesta inicial dibujaba las líneas según la duración de la voz. La versión final va más lejos: la obra escucha y recuerda.</p>
+      <h2>Cómo responde a tu voz</h2>
+      <ul class="map">
+        <li><b>Volumen</b><span>Controla la opacidad: cuánto se iluminan las líneas.</span></li>
+        <li><b>Tono</b><span>Grave da colores fríos, agudo da colores cálidos.</span></li>
+        <li><b>Memoria</b><span>Guarda la frecuencia mínima y máxima que usaste.</span></li>
+        <li><b>Aplauso</b><span>Cambia la onda central según ese rango y renueva los colores.</span></li>
+      </ul>
+      <p>Como la obra aprende el rango de cada persona mientras habla, no hace falta calibrarla: cualquier voz, grave o aguda, produce una imagen propia.</p>
+      <div class="btns">
+        <a class="btn main" href="https://sofiassanchez.github.io/tecno2/" target="_blank" rel="noopener">Probar la obra</a>
+        <a class="btn" href="https://youtu.be/4pNDXL6ih2k" target="_blank" rel="noopener">Ver el video explicativo</a>
+      </div>
+      <p class="note" style="margin-top:16px">Permití el micrófono y probá hablando, cantando y aplaudiendo.</p>
+    </div>
+  </div>
+</div></div>
+<div class="view" id="v-vhs"><header class="head">
+  <a class="back" href="#">Sofia — volver a proyectos</a>
+  <h1>Recomendaster Video</h1>
+  <p class="lead">Un videoclub de VHS donde una IA recomienda, y el público aprende cómo y por qué.</p>
+</header><img class="hero" alt="Puesto interactivo con un televisor de tubo que muestra la pantalla de inicio de Recomendaster Video, una videograbadora y cintas VHS" src="images/puesto-interactivo-con-un-televisor.jpg"><div class="paper">
+  <div class="cols">
+    <dl class="meta">
+      <dt>Tema</dt><dd>Uso de las inteligencias artificiales para personalizar la experiencia del usuario</dd>
+      <dt>Formato</dt><dd>Puesto interactivo con VHS, control de TV y lectora</dd>
+      <dt>Equipo</dt><dd>Proyecto grupal</dd>
+      <dt>Mi parte</dt><dd>Estética de cada sección e interacción</dd>
+      <dt>Herramientas</dt><dd>Figma, Arduino</dd>
+    </dl>
+    <div>
+      <h2>Entrar al local</h2>
+      <p>La experiencia empieza en un videoclub: un robot recibe a la persona y le pregunta cuánto sabe sobre los sistemas de recomendación. Desde ahí se elige qué ver entre cinco VHS.</p>
+      <h2>Cinco cintas, cinco subtemas</h2>
+      <p>Cada cinta existe en la pantalla y también en la mesa. Para verla, se la introduce en la lectora. Cada una funciona como un minijuego con su propia estética.</p>
+      <ol class="flow">
+        <li>Funcionamiento de los sistemas de recomendación</li>
+        <li>Sistemas de recomendación</li>
+        <li>Personalización y generalización</li>
+        <li>Ventajas de la personalización</li>
+        <li>Privacidad y explotación de datos personales</li>
+      </ol>
+      <p>Lo que se muestra en pantalla se corresponde con un objeto real que se puede tocar. Esa decisión convierte un tema abstracto en algo físico.</p>
+    </div>
+  </div>
+  <section class="gal">
+    <h2>Proceso y muestra</h2>
+    <div class="grid">
+      <figure><img alt="Pantallas de introducción diseñadas en Figma" src="images/pantallas-de-introduccion-disenadas-en.jpg"><figcaption>Pantallas de introducción, en Figma.</figcaption></figure>
+      <figure><img alt="Mapa de pantallas y ramificaciones de la interacción en Figma" src="images/mapa-de-pantallas-y-ramificaciones.jpg"><figcaption>Mapa de la interacción de una de las cintas.</figcaption></figure>
+      <figure><img alt="Arduino conectado a una lectora desarmada" src="images/arduino-conectado-a-una-lectora.jpg"><figcaption>El armado: Arduino y lectora.</figcaption></figure>
+      <figure><img alt="Las cinco cintas VHS numeradas en una caja iluminada junto al televisor" src="images/las-cinco-cintas-vhs-numeradas.jpg"><figcaption>Las cinco cintas, numeradas.</figcaption></figure>
+      <figure><img alt="El puesto el día de la muestra, con público frente al televisor" src="images/el-puesto-el-dia-de.jpg"><figcaption>El día de la muestra.</figcaption></figure>
+    </div>
+  </section>
+</div></div>
+<div class="view" id="v-radio"><header class="head">
+  <a class="back" href="#">Sofia — volver a proyectos</a>
+  <h1>Comunidad RED 92</h1>
+  <p class="lead">Una landing para que los oyentes de una radio se sumen a su comunidad de WhatsApp en un solo paso.</p>
+</header><img class="hero" alt="Parte superior de la landing: encabezado violeta con el mensaje No te pierdas ninguna noticia y el botón Únete ahora" src="images/parte-superior-de-la-landing.png"><div class="paper">
+  <div class="cols">
+    <dl class="meta">
+      <dt>Contexto</dt><dd>Proyecto de la Facultad de Artes (UNLP) para RED 92, radio de La Plata vinculada a un diario local</dd>
+      <dt>Objetivo</dt><dd>Que la gente se sume a la comunidad de WhatsApp</dd>
+      <dt>Mi parte</dt><dd>Diseño y programación de la landing y del flujo de registro</dd>
+      <dt>Formato</dt><dd>Responsive: escritorio y celular</dd>
+      <dt>Herramientas</dt><dd>Figma, HTML y CSS</dd>
+    </dl>
+    <div>
+      <h2>Qué se comparte en la comunidad</h2>
+      <p>La comunidad reúne noticias recientes, cortes de tránsito y lo que pasa en tiempo real en la ciudad. La landing explica ese valor rápido y lleva a una única acción: sumarse.</p>
+      <h2>Decisiones de diseño</h2>
+      <p>El botón "¡Únete ahora!" aparece en el encabezado, en la portada y al cierre de la página, así que siempre hay uno a mano sin importar cuánto se scrollee. El mensaje principal es corto y el valor de la comunidad se explica en tres ideas: enterate de las noticias, participá de los concursos y pedí tu música favorita. Un carrusel de notas reales muestra qué tipo de contenido llega.</p>
+      <h2>Del diseño al código</h2>
+      <p>Después de diseñar la landing en Figma, la programé yo con HTML y CSS. El diseño se adapta a cualquier pantalla, de escritorio a celular.</p>
+      <h2>Registro en tres pasos</h2>
+      <ol class="flow">
+        <li>La persona toca "¡Únete ahora!" y se abre un formulario corto.</li>
+        <li>Completa solo dos datos: nombre y mail.</li>
+        <li>Recibe en pantalla la confirmación y la indicación de revisar su correo para recibir la invitación.</li>
+      </ol>
+    </div>
+  </div>
+  <section class="gal">
+    <h2>Diseño en Figma</h2>
+    <div class="grid">
+      <figure><img alt="Diseño completo de la landing en versión escritorio" src="images/diseno-completo-de-la-landing.png"><figcaption>La landing completa, versión escritorio.</figcaption></figure>
+      <figure><img alt="Cuatro pantallas del formulario de registro: vacío, con nombre, con mail y mensaje de confirmación" src="images/cuatro-pantallas-del-formulario-de.png"><figcaption>El formulario y su confirmación.</figcaption></figure>
+    </div>
+  </section>
+</div></div>
+</main>
+<script src="script.js"></script>
+</body></html>
